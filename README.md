@@ -77,6 +77,10 @@ npm run e2e
 
 测试专用固定口令仅存在于独立的回环测试数据库，生产 bootstrap 不使用它。运行目录和浏览器产物位于忽略提交的 .test-runtime/ 与 output/。
 
+## 加入社群
+<img width="1284" height="2283" alt="微信图片_20261030190348_75_72" src="https://github.com/user-attachments/assets/047d411a-21e2-445e-a56b-6d0f602c1784" />
+
+
 ## 文档入口
 
 所有设计、业务、运维和开发文档统一放在 **[docx/](docx/README.md)**。
