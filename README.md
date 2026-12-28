@@ -21,6 +21,23 @@
 
 项目 Logo 使用用户提供的 Q 版原图，详见 [品牌资源](docx/DEVELOPMENT.md#branding)。
 
+<!-- project-film:start -->
+
+## 90 秒项目短片
+
+<a href=".github/media/promo.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/media/poster.png">
+    <img src=".github/media/preview.gif" alt="弗洛洛 ERP · 90 秒项目短片" width="960">
+  </picture>
+</a>
+
+[观看完整短片](.github/media/promo.mp4) · [静态封面](.github/media/poster.png) · [中文字幕](.github/media/captions.vtt) · [可编辑源码](.github/media/promo-source.zip)
+
+90 秒 · 1080p · 原创配乐。功能动效采用已标注的示例数据，具体能力与限制以本文档为准。
+
+<!-- project-film:end -->
+
 ## Docker Compose
 
 需要 Docker Compose。默认配置仅绑定本机，尚未在本开发机进行容器启动验证。
