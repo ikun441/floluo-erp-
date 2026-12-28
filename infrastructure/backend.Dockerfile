@@ -1,7 +1,7 @@
 FROM python:3.13-slim
 WORKDIR /app
 RUN pip install --no-cache-dir uv==0.13.1
-COPY pyproject.toml uv.lock ./
+COPY pyproject.toml uv.lock LICENSE ./
 COPY backend ./backend
 COPY alembic.ini ./
 RUN uv sync --frozen --no-dev && useradd --uid 10001 --create-home app

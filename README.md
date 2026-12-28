@@ -92,3 +92,7 @@ npm run e2e
 | 采购、销售、消息等业务流程 | [业务文档导航](docx/README.md#business)                          |
 | 架构、数据库、API 与安全   | [开发文档导航](docx/README.md#development)                       |
 | 后续会话的开发规范         | [AGENTS.md](AGENTS.md)                                           |
+
+## 许可证
+
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 许可。第 2 条明确排除 Anthropic, PBC、其关联方及该条列明的其他主体。
